@@ -1,3 +1,3 @@
 # passport.catalystsociety.id
 
-Halaman program Catalyst Passport. Dibangun otomatis dari repositori catalystsociety.id (`python scripts/build-passport-site.py`); jangan diedit langsung di sini.
+Subdomain lama. Semua alamat dialihkan ke https://catalystsociety.id/catalyst-passport/ (Passport sekarang ada di domain utama).
